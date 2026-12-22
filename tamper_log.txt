@@ -1,0 +1,114 @@
+ok   untouched bundle passes: PASS: all semantic checks
+ok   kernel first positive bin inflated 10 percent: results/fields/luna/kernel/5: recomputed 0.00998806, file 0.010986866000000001
+ok   negative lag bin hidden: results/fields/luna/kernel/4: recomputed 0.00268881, file 0.0
+ok   kernel sign flipped: results/fields/luna/kernel/7: recomputed 0.00668175, file -0.00668175
+ok   summed response inflated: results/fields/luna/sum_0_60: recomputed 0.029016, file 0.03133728
+ok   mean lag altered: results/fields/luna/mean_lag_days: recomputed 29.1924, file 32.1924
+ok   trailing fraction altered: results/fields/luna/trailing_fraction: recomputed 1.501, file 1.801
+ok   null z inflated: results/fields/luna/null/z_sum_0_60: recomputed 12.4669, file 14.4669
+ok   null draws trimmed: results/fields/luna/null/draws: length differs
+ok   null draws shrunk: results/fields/luna/null/draws/0/0: recomputed 0.00155454, file 0.00077727
+ok   null maximum understated: results/fields/luna/null/max_abs_null_sum_0_60: recomputed 0.00872151, file 0.006977208
+ok   ledger used count changed: results/fields/luna/ledger/used: derived 201709, file 201809
+ok   ledger rows silently dropped: results/fields/greebo/ledger/artefact: derived 129303, file 128803
+ok   ledger moved between classes: results/fields/maki/ledger/star_halo: derived 206270, file 206271
+ok   epoch label changed: results/fields/luna/epochs/3: derived 'o012', file 'o999'
+ok   epoch time changed: results/fields/greebo/t_days/4: recomputed 56.348, file 57.348
+ok   control kernel altered: results/fields/greebo/kernel/6: recomputed -0.021244, file -0.011243999999999999
+ok   control trailing fraction altered: results/fields/maki/trailing_fraction: recomputed -0.0439805, file 0.05601950000000001
+ok   dust correlation time altered: results/fields/luna/acf/T_days: recomputed 16.5298, file 18.182780000000005
+ok   held out covariance altered: results/held_out_epoch/observed: recomputed 6.92568e-05, file 7.618248000000002e-05
+ok   held out difference altered: results/held_out_epoch/residual: recomputed -1.21017e-06, file -1.2706785000000001e-06
+ok   held out prediction broken: results/held_out_epoch/predicted: recomputed 7.0467e-05, file 0.000140934
+ok   SN 1993J chi2 lowered: results/templates/SN1993J/chi2: recomputed 17.4509, file 13.960720000000002
+ok   plateau type relabelled: results/templates/SN1999em/type: derived 'II-P', file 'IIb'
+ok   degrees of freedom altered: results/templates/SN2013df/dof: derived 7, file 10
+ok   module statistic inflated: results/module_test/module A/antisymmetry: recomputed 0.000951073, file 0.0011412876
+ok   module pixel pairs altered: results/module_test/module B edges/pixel_pairs: derived 1529045, file 1529044
+ok   comparison trailing part hidden: results/two_part/maki/trailing: recomputed 0.0339788, file 0.0
+ok   Luna prompt part understated: results/two_part/luna/prompt: recomputed 0.0061399, file 0.00306995
+ok   trailing error shrunk: results/two_part/luna/trailing_err: recomputed 0.00254488, file 0.00127244
+ok   model free asymmetry inflated: results/fields/luna/antisymmetry/0/value: recomputed 0.01405, file 0.0147525
+ok   comparison field asymmetry hidden: results/fields/greebo/antisymmetry/3/value: recomputed -0.00650436, file 0.0
+ok   kernel covariance inflated: results/fields/luna/kernel_cov/5/5: recomputed 1.30251e-06, file 1.953765e-06
+ok   no lag rival weakened: results/templates/no lag/chi2: recomputed 306.185, file 153.0925
+ok   bootstrap significance inflated: results/fields/luna/z_boot_0_60: recomputed 12.1473, file 14.1473
+ok   NaN in results: ValueError: non finite number in JSON: NaN
+ok   template removed from results: results/templates: keys differ
+ok   results and outputs disagree: results: keys differ
+ok   F070W epochs in reverse order: luna f070w o027: stored footprint against mosaic WCS
+ok   two F444W epochs swapped: luna f444w o011: stored footprint against mosaic WCS
+ok   F070W shifted by two pixels: wide f070w o009: differs from the small cube
+ok   epoch deleted from control cube: maki f200w: epochs
+ok   time stamp of one epoch changed: greebo f444w o019: time stamp against archive header
+ok   wide field cube rescaled: wide f070w o009: differs from the small cube
+ok   template photometry shifted by ten days: results/two_part/luna/prompt: recomputed 0.00768621, file 0.0061399
+ok   provenance entry removed: provenance must list 76 distinct mosaics
+ok   prior art record without SkyDex: search record: services
+ok   report number edited: REPORT.md is not what the derived results give
+ok   report section removed: REPORT.md is not what the derived results give
+ok   figure truncated: OSError: image file is truncated
+ok   audit: 24 of 24 positive pairs changed to 23 with a negative minimum: results/fields/luna/antisymmetry/3/pair_min: recomputed 0.00886884, file -0.001
+ok   audit: bootstrap error halved and response significance doubled: results/fields/luna/z_boot_0_60: recomputed 12.1473, file 24.2946
+ok   audit: cancelling displacement set to 5 mas: results/translation/luna/along/zero_crossing_mas: recomputed 682.551, file 5.0
+ok   audit: held out prediction altered: results/held_out_epoch/predicted: recomputed 7.0467e-05, file 5.6373600000000005e-05
+ok   audit: future observation date altered: prospective/spec.json is not the frozen file
+ok   audit: epoch pair identifiers swapped: results/module_test/module A/pairs/0/i: derived 'o009', file 'o011'
+ok   audit kind: no lag null shrunk by half: results/delay_calibration/null_values/0: recomputed 0.00042237, file 0.000211185
+ok   audit kind: large block errors halved: results/delay_calibration/largest_block_err: recomputed 0.00149138, file 0.00074569
+ok   audit kind: module A error divided by four: results/module_test/module A/err: recomputed 0.00109881, file 0.0002747025
+ok   audit kind: echo speed altered: results/propagation/speed_mas_day: recomputed 17.9581, file 23.345530000000004
+ok   audit: sky centre moved in every Luna cube: luna f444w: grid centre, pixel scale or step
+ok   audit: pixel scale doubled in every Maki cube: maki f444w: grid centre, pixel scale or step
+ok   audit: held out F070W time stamp moved by four days: luna f070w o027: time stamp against archive header
+ok   held out time stamps moved by four days in both cubes and the provenance record: jw08527-o027_t006_nircam_clear-f070w_i2d.fits: header date and MJD disagree
+ok   audit: figure 3 replaced by figure 2: fig3_lightcurves.png is not the figure that the results give
+ok   one data point erased in figure 5: fig5_calibration.png is not the figure that the results give
+ok   module map mirrored: module map o009
+ok   mosaic orientation altered in the provenance: jw08527-o017_t003_nircam_clear-f200w_i2d.fits: sky coordinates differ from the frozen header by 36000.0 mas
+ok   Maki July epoch removed: maki f444w: epochs
+ok   bright star map emptied: luna ledger recomputed {'raw': 1183744, 'outside_common_footprint': 238435, 'static_source': 95932, 'artefact': 43998, 'star_halo': 83244, 'low_dust_activity': 505494,
+ok   pass interval of the prediction widened: prospective/spec.json is not the frozen file
+ok   release date changed in the spec file only: prospective/spec.json is not the frozen file
+ok   aggregation rule of the frozen evaluator changed: prospective/evaluate.py is not the frozen file
+ok   template source list removed: SN2008ax: photometry sources
+ok   audit 2, passed then: Luna F070W unit changed to Jy/pixel: jw08527-o009_t002_nircam_clear-f070w_i2d.fits: unit 'Jy/pixel' is not MJy/sr
+ok   audit 2, passed then: o027 F070W CRVAL1 moved by 0.0005 deg: jw08527-o027_t006_nircam_clear-f070w_i2d.fits: sky coordinates differ from the frozen header by 985.6 mas
+ok   audit 2 kind: unit of one control mosaic changed: jw08527-o031_t010_nircam_clear-f200w_i2d.fits: unit 'MJy' is not MJy/sr
+ok   audit 2 kind: unit changed in all 76 records: jw08527-o001_t001_nircam_clear-f200w_i2d.fits: unit 'Jy/pixel' is not MJy/sr
+ok   audit 2 kind: o027 F444W CRVAL2 moved by 100 mas: jw08527-o027_t006_nircam_clear-f444w_i2d.fits: sky coordinates differ from the frozen header by 100.0 mas
+ok   audit 2 kind: one CDELT enlarged by 1 part in 10,000: jw08527-o021_t003_nircam_clear-f200w_i2d.fits: sky coordinates differ from the frozen header by 18.2 mas
+ok   audit 2 kind: both filters of one visit moved together by 985 mas: jw08527-o043_t002_nircam_clear-f070w_i2d.fits: sky coordinates differ from the frozen header by 986.7 mas
+ok   audit 2 kind: CRVAL1 moved in the provenance and in the reference record: jw08527-o027_t006_nircam_clear-f070w_i2d.fits: sky coordinates differ from the frozen header by 985.6 mas
+ok   audit 2, passed then: SN 1999em raw point count zero and explosion reference erased: SN1999em: number of raw points
+ok   audit 2 kind: raw point count zero alone: SN2005cs: number of raw points
+ok   audit 2 kind: explosion reference blank alone: SN2011fe: explosion date without a reference
+ok   audit 2 kind: one source with zero points: SN1993J: photometry sources
+ok   audit 2, passed then: first query count zero with 11 entries kept: search record: arXiv 'all:"light echo" AND all:"Cassiopeia A"' counts 0 hits and keeps 11
+ok   audit 2 kind: entries deleted, count kept: search record: arXiv 'all:"light echoes" AND all:"Cassiopeia A"' counts 11 hits and keeps 0
+ok   audit 2 kind: count of a shortened list below its length: search record: OpenAlex 'Cassiopeia A light echo JWST' counts 3 hits and keeps 10
+ok   audit 2: grid centre rounded to 350.863: prospective/spec.json is not the frozen file
+ok   audit 2: minimum coverage 60 percent: prospective/spec.json is not the frozen file
+ok   audit 2: o027 put in the place of a training epoch: prospective/spec.json is not the frozen file
+ok   audit 2: earlier release date of o044: prospective/spec.json is not the frozen file
+ok   audit 2 kind: o041 replaced by o016 as long partner: prospective/spec.json is not the frozen file
+ok   audit 2: known delay injection reversed: results/delay_calibration/known_lag/optical 24 d later/0: recomputed 0.0215286, file -0.0215286
+ok   audit 2: dust depth multiplied by ten: results/geometry/depth_pc: recomputed 0.0220698, file 0.220698
+ok   audit 2: 24 positive pairs claimed for module A: results/module_test/module A/positive_pairs: derived 17, file 24
+ok   audit 2: shifted SN 1999em chi2 set to 11: results/templates/SN1999em/chi2_if_explosion_2d_off/0: recomputed 196.844, file 11.0
+ok   audit 2: every pixel said to survive in July: results/held_out_epoch/pixels: derived 200118, file 201709
+ok   audit 2 kind: forecast said to use fewer pixels: results/held_out_epoch/forecast_pixels: derived 201709, file 200118
+ok   audit 2 kind: distributed depth rival hidden: results/depth_rival/distributed/chi2: recomputed 9.40053, file 94.0
+ok   audit 2 kind: failed boundary case hidden: results/prospective/rehearsal: length differs
+ok   broken evaluator, coverage never checked: noticed by: o044 one pixel below the smallest allowed coverage; o044 with no usable pixel; o044 with no usable frozen pixel, rest of the map present; o044 at 44.6
+ok   broken evaluator, coverage of the new epoch alone: noticed by: o044 at 44.6 percent, o045 complete; 30,000 different pixels missing in each
+ok   broken evaluator, denominator never checked: noticed by: ZeroDivisionError: float division by zero
+ok   broken evaluator, second outlier map after the first dilation: noticed by: adjacent outliers in different filters
+ok   broken evaluator, missing partners ignored: noticed by: o045 without o044; o044 with a wrong time, o045 good; a different partner cannot stand in for the frozen one
+ok   broken evaluator, time stamps never checked: noticed by: o044 time stamps +1 d in both filters; o044 time stamps -8 d in both filters
+ok   broken evaluator, F070W time stamp ignored: noticed by: o044 F444W time stamp alone +1 d; o044 F070W time stamp alone +1 d; o044 with a wrong time, o045 good
+ok   broken evaluator, interval without its ends: noticed by: test 1 interval includes its ends and nothing more
+ok   broken evaluator, test 2 accepts equality: noticed by: test 2 needs strictly less
+ok   broken evaluator, repeated identifiers accepted: noticed by: o044 given twice
+101/101 tampered copies rejected, untouched copy accepted
+10/10 broken evaluators noticed by the boundary cases

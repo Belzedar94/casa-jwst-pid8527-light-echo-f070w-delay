@@ -1,0 +1,38 @@
+unavailable: o044 f070w: observation time
+unavailable: o044 f444w: observation time
+unavailable: o044: the two filters do not share one observation time
+unavailable: o044 f444w: programme, observation or visit
+unavailable: o044 f444w: programme, observation or visit
+unavailable: o044 f070w: programme, observation or visit
+unavailable: o044 f444w: target name
+unavailable: o044 f070w: filter or pupil
+unavailable: o044 f070w: unit
+unavailable: o044 f444w: data type, dimensions or scaling
+unavailable: o044 f444w: data type, dimensions or scaling
+unavailable: o044 f444w: projection or frame
+unavailable: o044 f070w: pixel scale
+unavailable: o044 f444w: grid centre lies outside the mosaic
+unavailable: o044 f070w: 0 public mosaics found
+unavailable: o043 is not in the frozen list
+ok   f444w: scene recovered on the frozen grid, largest error 0.00026 MJy/sr
+ok   f070w: scene recovered on the frozen grid, largest error 0.00032 MJy/sr
+ok   evaluate.py accepts the identity of the built file
+ok   F070W block with 12 of 16 valid samples kept
+ok   F070W block with 11 of 16 valid samples dropped
+ok   F070W time stamp one day late
+ok   F444W time stamp eight days early
+ok   time stamps 0.03 d apart
+ok   other programme
+ok   other observation
+ok   other visit
+ok   other target
+ok   other filter
+ok   other unit
+ok   double precision data
+ok   scaled data
+ok   other projection
+ok   pixel size doubled
+ok   mosaic of another place
+ok   one filter not public
+ok   epoch outside the frozen list
+21/21 cases behave as written

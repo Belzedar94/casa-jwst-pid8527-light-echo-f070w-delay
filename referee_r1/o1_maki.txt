@@ -1,0 +1,17 @@
+maki 103216 max |tA-tB| d 7.40743416827172e-07
+kernel e3 [-15.4  -8.7  -3.1 -15.   65.7  76.1  -8.    5.3  -7.   -8.5 -10.3  -8.2]
+ model free antisym lag 3 20 0.0106 +- 0.0021 z 5.1
+ model free antisym lag 20 35 0.0119 +- 0.0029 z 4.2
+ model free antisym lag 35 50 0.0099 +- 0.0022 z 4.5
+ model free antisym lag 50 75 0.0018 +- 0.0013 z 1.4
+ model free antisym lag 75 141 -0.0084 +- 0.0026 z -3.3
+two part [0.15995246 0.03745276]
+INJ zero lag [ -7.8  -9.1   5.1 -14.5  51.6  57.8 -17.3   4.8  -6.8  -7.2   4.2  -2.4] antisym<35 0.0004+-0.0013 two [117.3  -0.3]
+INJ zero lag blurred 0.8 px [ -6.8  -8.4   4.8 -12.4  48.   53.8 -15.    4.6  -5.9  -6.4   4.7  -1.7] antisym<35 0.0004+-0.0013 two [109.    0.6]
+INJ noise only [-0.5 -2.6  0.7 -0.1 -1.3  4.7 -2.4  0.4  1.4 -1.1  7.1  1.5] antisym<35 0.0004+-0.0013 two [ 1.3 -0.6]
+INJ lag 10 [ -1.6  -6.8   1.    5.6 -21.8 197.8   0.8   4.8   2.6   2.    7.8   7.9] centroid all bins 13.2
+INJ lag 20 [ -1.1  -2.    0.6   5.   -5.   53.9 149.7 -13.3  17.1   4.5  14.7  11. ] centroid all bins 24.8
+INJ lag 40 [ 11.8  23.4  34.1  44.   46.4  99.2  31.7 271.7 109.  115.1 106.9 190. ] centroid all bins 39.6
+PAIR centre raw 0.0122 = demeaned part 0.0107 + static short wave 0.0012 + static F444W 0.0003
+PAIR per later epoch e3 {'o002': np.float64(13.3), 'o003': np.float64(15.4), 'o004': np.float64(16.4), 'o005': np.float64(15.6), 'o006': np.float64(11.5), 'o040': np.float64(8.3), 'o007': np.float64(13.0), 'o008': np.float64(11.4), 'o035': np.float64(13.8), 'o036': np.float64(4.1), 'o037': np.float64(12.9)}
+corr(static F444W, static short) 0.7317818359909685

@@ -1,0 +1,124 @@
+{
+ "version": "amendment 1",
+ "amended_utc": "2026-12-22",
+ "amendment": "Replaces the round 2 file, which is kept in bundle_p2_v2. Same visits, training epochs, thresholds and hypotheses. Changed: grid centre written in full precision (the round 2 file said 350.863 because of display rounding; its code used 350.8625), both outlier maps taken from one finite mask, joint coverage and denominator checked for every pair before division, exact partner sets for both tests, identity and time checks for both filters.",
+ "authority": "This file alone sets the visits, times, partners, grid, windows, limits and frozen values. evaluate.py and build_epoch.py load it; nothing in the bundle writes it. The filter width, the noise and clipping multipliers and the 4 x 4 block are described here and written in core.py, evaluate.py and build_epoch.py, whose digests verify_bundle.py pins.",
+ "field": "Luna",
+ "programme": "JWST PID 8527",
+ "programme_id": "08527",
+ "target": "LUNA-REPEATED",
+ "filters": [
+  "F444W",
+  "F070W"
+ ],
+ "unit": "MJy/sr",
+ "epochs": [
+  {
+   "obs": "o044",
+   "observed_utc": "2025-12-28T19:42:15",
+   "observed_mjd": 61037.82101260417,
+   "public_utc": "2026-12-29T10:01:20",
+   "partners": {
+    "pairs_short_d": [
+     "o042",
+     "o043"
+    ],
+    "pairs_near_d": [
+     "o043"
+    ],
+    "pairs_long_d": [
+     "o041"
+    ]
+   }
+  },
+  {
+   "obs": "o045",
+   "observed_utc": "2026-01-13T08:30:23",
+   "observed_mjd": 61053.35443886574,
+   "public_utc": "2027-01-13T14:40:09",
+   "partners": {
+    "pairs_short_d": [
+     "o043",
+     "o044"
+    ],
+    "pairs_near_d": [
+     "o044"
+    ],
+    "pairs_long_d": [
+     "o042"
+    ]
+   }
+  }
+ ],
+ "time_source": "public MAST metadata, start time, identical in both filters; for the 12 training epochs that field equals the header EXPSTART",
+ "time_tolerance_d": 0.05,
+ "band_time_tolerance_d": 0.01,
+ "grid": {
+  "size": 1088,
+  "pixel_arcsec": 0.125,
+  "centre_ra_dec": [
+   350.8625,
+   56.8308
+  ],
+  "storage_step": 0.0005,
+  "storage_limit": 16.0,
+  "projection": "TAN, north up, east left",
+  "short_filter": "4 x 4 block mean, at least 12 of 16 valid, then bilinear",
+  "long_filter": "bilinear",
+  "max_bad_weight": 0.05
+ },
+ "training_epochs": [
+  "o009",
+  "o010",
+  "o011",
+  "o012",
+  "o013",
+  "o014",
+  "o046",
+  "o015",
+  "o016",
+  "o041",
+  "o042",
+  "o043"
+ ],
+ "july_epoch_o027": "excluded from masks, means, clipping limit and partners",
+ "masks": "source, artefact, halo and activity masks come from the 12 training epochs only and never change",
+ "frozen": {
+  "pixels": 201709,
+  "clean_sky": 672362,
+  "f070w_clip": 0.04099969029624694,
+  "artefact_cuts": [
+   0.22239001574087885,
+   0.08599081961810588
+  ]
+ },
+ "min_coverage": 0.8,
+ "coverage": "for every required pair: pixels of the frozen selection that are finite in both filters of both epochs, divided by all frozen pixels. Checked for each pair, together with a finite positive denominator, before any division",
+ "no_verdict": "a test gets NO VERDICT with a written reason if the epoch file fails an identity check, if a required partner is missing or an unlisted one is in the window, or if any required pair fails the coverage or denominator check",
+ "new_epoch_artefacts": "pixels where the new epoch lies outside the range of the 12 training epochs by more than 30 (F444W) or 8 (F070W) times the frozen noise. Both maps use the same finite mask; their union is grown once by one pixel and counts as missing",
+ "noise_support": "the frozen noise is the median absolute deviation over clean sky, after star halos are removed. The training artefact test uses the mask before halo removal, so the two noise values are not identical",
+ "filtering": "subtract the map median, then a 24 pixel box mean over frozen clean sky that is usable in that epoch",
+ "temporal_mean": "per pixel mean over the 12 filtered training epochs plus the one new epoch under test (13 maps, equal weight); it centres the new epoch and all its partners. When o045 is tested, o044 is a partner and is not in the mean",
+ "clipping": "F070W, after mean removal, at +- the frozen limit (6 x 1.4826 x median absolute training value); F444W is not clipped",
+ "pair_statistic": "numerator sum(x1*y2 - x2*y1), denominator sum((x1 - x2)^2)/2 over pixels, x = F444W, y = F070W, epoch 1 earlier",
+ "pairs_short_d": [
+  3,
+  35
+ ],
+ "pairs_near_d": [
+  3,
+  20
+ ],
+ "pairs_long_d": [
+  35,
+  50
+ ],
+ "aggregation": "PRIMARY: sum of numerators over pairs divided by sum of denominators over pairs. The arithmetic mean of the pair ratios is reported but never decides",
+ "pass_interval": [
+  0.0093,
+  0.017
+ ],
+ "verdict_1": "PASS if the primary statistic for pairs_short_d lies inside pass_interval, ends included, else FAIL",
+ "verdict_2": "PASS if the primary statistic for pairs_long_d is strictly below the one for pairs_near_d, else FAIL",
+ "overall": "none. The two verdicts are reported separately; a mixed outcome is reported as mixed"
+}

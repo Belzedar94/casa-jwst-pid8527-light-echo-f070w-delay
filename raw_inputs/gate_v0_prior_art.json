@@ -1,0 +1,785 @@
+[
+ {
+  "service": "arXiv",
+  "query": "all:\"light echo\" AND all:\"Cassiopeia A\"",
+  "utc": "2026-12-22T03:56:20.411982+00:00",
+  "count": 11,
+  "top": [
+   [
+    "2407.14584v2",
+    "Echo Location: Distances to Galactic Supernovae From ASAS-SN Light Echoes and 3D Dust Maps"
+   ],
+   [
+    "2401.02477v2",
+    "A JWST Survey of the Supernova Remnant Cassiopeia A"
+   ],
+   [
+    "1912.01924v1",
+    "Detection of Pristine Circumstellar Material of the Cassiopeia A Supernova"
+   ],
+   [
+    "1611.03576v1",
+    "The Korean 1592--1593 Record of a Guest Star: An `impostor' of the Cassiopeia A Supernova?"
+   ],
+   [
+    "1605.03186v2",
+    "Comparison of Diversity of Type IIb Supernovae with Asymmetry in Cassiopeia A Using Light Echoes"
+   ],
+   [
+    "1403.4978v1",
+    "Asymmetries in core-collapse supernovae from maps of radioactive $^{44}$Ti in CassiopeiaA"
+   ],
+   [
+    "1304.3973v2",
+    "X-ray observation of the shocked red supergiant wind of Cassiopeia A"
+   ],
+   [
+    "1203.1646v1",
+    "Probing Interstellar Dust with Infrared Echoes from the Cas A Supernova"
+   ],
+   [
+    "0805.4607v1",
+    "Scattered-Light Echoes from the Historical Galactic Supernovae Cassiopeia A and Tycho (SN 1572)"
+   ],
+   [
+    "0805.4557v1",
+    "The Cassiopeia A Supernova was of Type IIB"
+   ],
+   [
+    "0711.1554v1",
+    "CCO Pulsars as Anti-Magnetars: Evidence of Neutron Stars Weakly Magnetized at Birth"
+   ]
+  ]
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"light echoes\" AND all:\"Cassiopeia A\"",
+  "utc": "2026-12-22T03:56:23.860794+00:00",
+  "count": 11,
+  "top": [
+   [
+    "2407.14584v2",
+    "Echo Location: Distances to Galactic Supernovae From ASAS-SN Light Echoes and 3D Dust Maps"
+   ],
+   [
+    "2401.02477v2",
+    "A JWST Survey of the Supernova Remnant Cassiopeia A"
+   ],
+   [
+    "1912.01924v1",
+    "Detection of Pristine Circumstellar Material of the Cassiopeia A Supernova"
+   ],
+   [
+    "1611.03576v1",
+    "The Korean 1592--1593 Record of a Guest Star: An `impostor' of the Cassiopeia A Supernova?"
+   ],
+   [
+    "1605.03186v2",
+    "Comparison of Diversity of Type IIb Supernovae with Asymmetry in Cassiopeia A Using Light Echoes"
+   ],
+   [
+    "1403.4978v1",
+    "Asymmetries in core-collapse supernovae from maps of radioactive $^{44}$Ti in CassiopeiaA"
+   ],
+   [
+    "1304.3973v2",
+    "X-ray observation of the shocked red supergiant wind of Cassiopeia A"
+   ],
+   [
+    "1203.1646v1",
+    "Probing Interstellar Dust with Infrared Echoes from the Cas A Supernova"
+   ],
+   [
+    "0805.4607v1",
+    "Scattered-Light Echoes from the Historical Galactic Supernovae Cassiopeia A and Tycho (SN 1572)"
+   ],
+   [
+    "0805.4557v1",
+    "The Cassiopeia A Supernova was of Type IIB"
+   ],
+   [
+    "0711.1554v1",
+    "CCO Pulsars as Anti-Magnetars: Evidence of Neutron Stars Weakly Magnetized at Birth"
+   ]
+  ]
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"infrared echoes\" AND all:\"Cas A\"",
+  "utc": "2026-12-22T03:56:27.117020+00:00",
+  "count": 3,
+  "top": [
+   [
+    "2010.00662v2",
+    "Near-Infrared and Optical Observations of Type Ic SN2020oi and broad-lined Ic SN2020bvc: Carbon Monoxide, Dust and High-Velocity Supernova Ejecta"
+   ],
+   [
+    "1203.1646v1",
+    "Probing Interstellar Dust with Infrared Echoes from the Cas A Supernova"
+   ],
+   [
+    "0802.0221v2",
+    "Infrared Echoes Reveal the Shock Breakout of the Cas A Supernova"
+   ]
+  ]
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"infrared echo\" AND all:supernova AND submittedDate:[202401010000 TO 202612312359]",
+  "utc": "2026-12-22T03:56:30.364863+00:00",
+  "count": 4,
+  "top": [
+   [
+    "2603.14137v1",
+    "Nebular Phase Evolution of SN 2023ixf (I): From Circumstellar Infrared Echo to the onset of in-situ Dust Formation in a Type II Supernova"
+   ],
+   [
+    "2602.02691v2",
+    "An infrared echo from a circumstellar disk in the hydrogen- and helium-poor SN 2024aecx"
+   ],
+   [
+    "2508.17582v1",
+    "The Near-Infrared Echo from SN 2023xgo: Evidence for a Massive Pre-Supernova Eruption in a Type Ibn/Icn Supernova"
+   ],
+   [
+    "2501.13157v1",
+    "Time-Dependent Radiation Transport Simulations of Infrared Echoes from Dust-Shrouded Luminous Transients"
+   ]
+  ]
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"dust echo\" AND all:\"Cas A\"",
+  "utc": "2026-12-22T03:56:33.622637+00:00",
+  "count": 1,
+  "top": [
+   [
+    "2604.08686v2",
+    "Ghosts of eruptions past: Searching for historical Galactic supernovae using variable thermal dust echoes and machine learning"
+   ]
+  ]
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"JWST\" AND all:\"Cas A\" AND submittedDate:[202506010000 TO 202612312359]",
+  "utc": "2026-12-22T03:56:37.192771+00:00",
+  "count": 24,
+  "top": [
+   [
+    "2612.15721v2",
+    "Investigating the Heart of Cassiopeia A: High Resolution Mapping of the Unshocked Ejecta with JWST"
+   ],
+   [
+    "2611.41542v1",
+    "JWST Resolves Dust Emission from Individual Ejecta Clumps in Cassiopeia A: Dominant Grain Compositions Point to a Shell Merger in the Progenitor"
+   ],
+   [
+    "2609.30526v1",
+    "The 91T/99aa-like Type Ia Supernova 2019vrq, Part II: 3D, Non-LTE, Low-Amplitude, Pulsating Delayed-Detonation Models of a Promising Standard Candle"
+   ],
+   [
+    "2609.25349v1",
+    "Calcium Triplet Absorption is Common around Little Red Dots"
+   ],
+   [
+    "2609.24970v1",
+    "Elemental Abundances of Cool Stars: A Spectroscopic Framework Applied to Five Planet-Host Stars"
+   ],
+   [
+    "2609.22623v1",
+    "Balmer Absorption Series and Broad Metal Lines in Two Luminous Little Red Dots"
+   ],
+   [
+    "2609.21939v1",
+    "Stellar Yields of Rapidly Rotating Population III Stars for the High Redshift Universe"
+   ],
+   [
+    "2608.15912v1",
+    "A High-Resolution Spectroscopic Survey of Directly Imaged Companion Hosts: III. Characterization of the Cold Imaged Planet Hosts AF Lep A and $\u03b5$ Indi A"
+   ],
+   [
+    "2608.10451v2",
+    "JWST Spectroscopy of Type Ia Supernova 2025rbs from Maximum Light to the Nebular Phase"
+   ],
+   [
+    "2607.09851v2",
+    "Benchmark Brown Dwarf Systems I: Chemical Abundance Analysis of FGK Stars with Wide-Separation Brown Dwarf Companions Using PEPSI"
+   ],
+   [
+    "2607.00111v1",
+    "JWST Observations of Calcium-Strong Transients: I. Complex Nebular He Emission in SN 2024uj"
+   ],
+   [
+    "2606.30719v1",
+    "Global trends in morphology from massive to dwarf galaxies"
+   ],
+   [
+    "2604.05221v1",
+    "A Chemical Mismatch Between Young Stars and Their Inner Disks"
+   ],
+   [
+    "2603.24585v2",
+    "Unlocking HST's Stellar Treasure Trove: Stellar Activity Minima for HAT-P-11 Offer Prime Windows for Transmission Spectroscopy"
+   ],
+   [
+    "2602.09085v1",
+    "Multi-wavelength morphology and dust emission in low-redshift dwarf galaxies in COSMOS-Web with HST and JWST"
+   ],
+   [
+    "2601.17499v1",
+    "Deciphering the Remnants of Core-Collapse Supernovae: Reconstructing Progenitor Star Properties and Explosion Mechanisms"
+   ],
+   [
+    "2512.19783v2",
+    "SN 2025ogs: A Spectroscopically-Normal Type Ia Supernova at z = 2 as a Benchmark for Redshift Evolution"
+   ],
+   [
+    "2511.08311v1",
+    "Coordinated Space- and Ground-based Monitoring of Accretion Bursts in a Protoplanetary Disk: The Orbital and Accretion Properties of DQ Tau"
+   ],
+   [
+    "2510.09600v5",
+    "JWST Observations of SN 2024ggi II: NIRSpec Spectroscopy and CO Modeling at 285 and 385 Days Past the Explosion"
+   ],
+   [
+    "2510.00101v1",
+    "Irony at z=6.68: a bright AGN with forbidden Fe emission and multi-component Balmer absorption"
+   ],
+   [
+    "2508.03395v1",
+    "The compact object and innermost ejecta of SN 1987A"
+   ],
+   [
+    "2507.10659v2",
+    "The Discovery of Little Red Dots in the Local Universe: Signatures of Cool Gas Envelopes"
+   ],
+   [
+    "2507.06412v1",
+    "Wakes from Companion Interactions in Type Ia Supernovae Nebular Emission Line Profiles"
+   ],
+   [
+    "2506.05470v2",
+    "Probing neutral outflows in z ~ 2 galaxies using JWST observations of Ca II H and K absorption lines"
+   ]
+  ]
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"8527\" AND all:JWST AND all:echo",
+  "utc": "2026-12-22T03:56:40.054473+00:00",
+  "count": 0,
+  "top": []
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"light echo\" AND submittedDate:[202611010000 TO 202612312359]",
+  "utc": "2026-12-22T03:56:42.867280+00:00",
+  "count": 0,
+  "top": []
+ },
+ {
+  "service": "arXiv",
+  "query": "all:\"light echoes\" AND submittedDate:[202611010000 TO 202612312359]",
+  "utc": "2026-12-22T03:56:45.634982+00:00",
+  "count": 0,
+  "top": []
+ },
+ {
+  "service": "arXiv",
+  "query": "abs:\"shock breakout\" AND abs:echo",
+  "utc": "2026-12-22T03:56:48.667712+00:00",
+  "count": 7,
+  "top": [
+   [
+    "2604.08686v2",
+    "Ghosts of eruptions past: Searching for historical Galactic supernovae using variable thermal dust echoes and machine learning"
+   ],
+   [
+    "2503.12950v1",
+    "JWST/MIRI detects the dusty SN1993J about 30 years after explosion"
+   ],
+   [
+    "1511.00336v1",
+    "Jet or Shock Breakout? The Low-Luminosity GRB 060218"
+   ],
+   [
+    "1504.08323v1",
+    "LEGUS Discovery of a Light Echo Around Supernova 2012aw"
+   ],
+   [
+    "1309.4891v1",
+    "The Mid-Infrared Light Curve of Nearby Core-Collapse Supernova SN2011dh (PTF11eon)"
+   ],
+   [
+    "1203.1646v1",
+    "Probing Interstellar Dust with Infrared Echoes from the Cas A Supernova"
+   ],
+   [
+    "astro-ph/0612177v1",
+    "SN 1987A at the end of its second decade"
+   ]
+  ]
+ },
+ {
+  "service": "OpenAlex",
+  "query": "Cassiopeia A light echo JWST",
+  "utc": "2026-12-22T03:56:51.712588+00:00",
+  "count": 17,
+  "top": [
+   [
+    "2026-12-15",
+    "A 22-year proper motion for J232101.52+581102.5 in the Cassiopeia A light-echo field",
+    "https://doi.org/10.5281/zenodo.25263896"
+   ],
+   [
+    "2025-04-29",
+    "Cassiopeia A\u2019s Reverse Shock and Its Effects on the Expanding SN Ejecta",
+    "https://doi.org/10.3847/1538-4365/adbf15"
+   ],
+   [
+    "2026-03-23",
+    "Observations of Early Black Holes Before and After JWST",
+    "https://doi.org/10.48550/arxiv.2603.21976"
+   ],
+   [
+    "2025-05-01",
+    "JWST/MIRI detects the dusty SN1993J about 30 years after explosion",
+    "https://doi.org/10.1051/0004-6361/202451470"
+   ],
+   [
+    "2026-08-05",
+    "A JWST/MIRI Study of Dust in a Sample of Normal Type IIP Core Collapse Supernovae",
+    "https://doi.org/10.17909/fxr9-ck41"
+   ],
+   [
+    "2026-09-04",
+    "Ghosts of Eruptions Past: Searching for Historical Galactic Supernovae using Variable Thermal Dust Echoes and Machine Learning",
+    "https://doi.org/10.3847/1538-4357/ae96b3"
+   ],
+   [
+    "2025-06-25",
+    "Core-collapse supernovae",
+    "https://doi.org/10.1016/b978-0-443-21439-4.00090-0"
+   ],
+   [
+    "2025-11-05",
+    "Mid-infrared Dust Evolution and Late-time Circumstellar Medium Interaction in SN 2017eaw",
+    "https://doi.org/10.3847/1538-4357/ae00ba"
+   ],
+   [
+    "2026-02-19",
+    "Scale Invariance of the Virue\u00f1a\u2013Kerr Mechanism: The Crab Nebula (M1) as a Local Confirmation of the Latency Horizon Detected in DESI\u2013DR2",
+    "https://doi.org/10.5281/zenodo.18704144"
+   ],
+   [
+    "2026-09-22",
+    "SN2025aico: An Interesting Case Of $^{56}$Ni Mixing, Ejecta Asymmetries, and Dust Formation in a Type IIb Supernova",
+    "https://doi.org/10.48550/arxiv.2609.26935"
+   ]
+  ]
+ },
+ {
+  "service": "Zenodo",
+  "query": "Cassiopeia A light echo JWST",
+  "utc": "2026-12-22T03:56:54.451476+00:00",
+  "count": 5464961,
+  "top": [
+   [
+    "2026-12-22",
+    "Exact reference values and truncated classical simulations of the 127-qubit kicked-Ising circuit: code and data",
+    "10.5281/zenodo.25512282"
+   ],
+   [
+    "2026-12-22",
+    "Replication package for: Combining KDM and Large Language Models to Generate Unit Tests That Detect Real Faults",
+    "10.5281/zenodo.25511903"
+   ],
+   [
+    "2026-12-22",
+    "Data and code for: Per-frame image editing or streaming video diffusion? Performance trade-offs and comparison biases in live virtual try-on",
+    "10.5281/zenodo.25511941"
+   ],
+   [
+    "2026-12-22",
+    "\u1ecc\u0300\u1e63\u1eb9\u0301 M\u00e9j\u00ec, the Fifteenth Od\u00f9 of If\u00e1: Overcoming, Purity, and Celebration with Humility",
+    "10.5281/zenodo.25512167"
+   ],
+   [
+    "2026-12-22",
+    "From Pairwise Decoding to Purification and Quantum Theory",
+    "10.5281/zenodo.25512213"
+   ],
+   [
+    "2026-12-22",
+    "From Chaotic Superefficiency to Unitary Grover Dynamics - Koopman spectra, primitive-root codes and optimal local clock removal",
+    "10.5281/zenodo.25512032"
+   ],
+   [
+    "2026-12-22",
+    "Tail entropy and periodic growth under finite continuum intersections",
+    "10.5281/zenodo.25512217"
+   ],
+   [
+    "2026-09-30",
+    "Digital Archives, Open Access and Innovations in Information Management: Evolving Role of Libraries in Implementing National Education Policy 2020",
+    "10.5281/zenodo.25512184"
+   ]
+  ],
+  "note": "unquoted full text query, count is all loosely matching records; top hits unrelated"
+ },
+ {
+  "service": "OpenAlex",
+  "query": "Cas A light echoes NIRCam time series interstellar",
+  "utc": "2026-12-22T03:56:56.725937+00:00",
+  "count": 4,
+  "top": [
+   [
+    "2025-01-14",
+    "Early Results from GLASS-JWST. XXV. Electron Density in the Interstellar Medium at 0.7 \u2272 z \u2272 9.3 with NIRSpec High-resolution Spectroscopy",
+    "https://doi.org/10.3847/2041-8213/ad9eac"
+   ],
+   [
+    "2025-04-29",
+    "Cassiopeia A\u2019s Reverse Shock and Its Effects on the Expanding SN Ejecta",
+    "https://doi.org/10.3847/1538-4365/adbf15"
+   ],
+   [
+    "2026-11-25",
+    "Forward modeling linear variable filter data: High resolution PAH and Paschen-\u03b1 maps from SPHEREx",
+    "https://doi.org/10.21203/rs.3.rs-11682608/v1"
+   ],
+   [
+    "2026-08-28",
+    "Galactic Science with Ultra-High Angular Resolution X-ray Imaging",
+    "https://doi.org/10.48550/arxiv.2608.28746"
+   ]
+  ]
+ },
+ {
+  "service": "Zenodo",
+  "query": "Cas A light echoes NIRCam time series interstellar",
+  "utc": "2026-12-22T03:56:59.532597+00:00",
+  "count": 5534626,
+  "top": [
+   [
+    "2026-12-22",
+    "Exact reference values and truncated classical simulations of the 127-qubit kicked-Ising circuit: code and data",
+    "10.5281/zenodo.25512282"
+   ],
+   [
+    "2026-12-22",
+    "Replication package for: Combining KDM and Large Language Models to Generate Unit Tests That Detect Real Faults",
+    "10.5281/zenodo.25511903"
+   ],
+   [
+    "2026-12-22",
+    "Data and code for: Per-frame image editing or streaming video diffusion? Performance trade-offs and comparison biases in live virtual try-on",
+    "10.5281/zenodo.25511941"
+   ],
+   [
+    "2026-12-22",
+    "\u1ecc\u0300\u1e63\u1eb9\u0301 M\u00e9j\u00ec, the Fifteenth Od\u00f9 of If\u00e1: Overcoming, Purity, and Celebration with Humility",
+    "10.5281/zenodo.25512167"
+   ],
+   [
+    "2026-12-22",
+    "From Pairwise Decoding to Purification and Quantum Theory",
+    "10.5281/zenodo.25512213"
+   ],
+   [
+    "2026-12-22",
+    "From Chaotic Superefficiency to Unitary Grover Dynamics - Koopman spectra, primitive-root codes and optimal local clock removal",
+    "10.5281/zenodo.25512032"
+   ],
+   [
+    "2026-12-22",
+    "Tail entropy and periodic growth under finite continuum intersections",
+    "10.5281/zenodo.25512217"
+   ],
+   [
+    "2026-09-30",
+    "Digital Archives, Open Access and Innovations in Information Management: Evolving Role of Libraries in Implementing National Education Policy 2020",
+    "10.5281/zenodo.25512184"
+   ]
+  ],
+  "note": "unquoted full text query, count is all loosely matching records; top hits unrelated"
+ },
+ {
+  "service": "OpenAlex",
+  "query": "Cas A supernova shock breakout infrared echo timing",
+  "utc": "2026-12-22T03:57:00.427170+00:00",
+  "count": 6,
+  "top": [
+   [
+    "2026-03-14",
+    "Nebular Phase Evolution of SN 2023ixf (I): From Circumstellar Infrared Echo to the onset of in-situ Dust Formation in a Type II Supernova",
+    "https://doi.org/10.48550/arxiv.2603.14137"
+   ],
+   [
+    "2025-11-01",
+    "Near-infrared spectroscopy and detection of carbon monoxide in the Type II supernova SN 2023ixf",
+    "https://doi.org/10.1051/0004-6361/202555244"
+   ],
+   [
+    "2025-06-25",
+    "Core-collapse supernovae",
+    "https://doi.org/10.1016/b978-0-443-21439-4.00090-0"
+   ],
+   [
+    "2025-01-24",
+    "Science objectives of the Einstein Probe mission",
+    "https://doi.org/10.1007/s11433-024-2600-3"
+   ],
+   [
+    "2026-05-01",
+    "4th TDAMM Workshop White Paper",
+    "https://doi.org/10.2172/3365069"
+   ],
+   [
+    "2026-11-25",
+    "Forward modeling linear variable filter data: High resolution PAH and Paschen-\u03b1 maps from SPHEREx",
+    "https://doi.org/10.21203/rs.3.rs-11682608/v1"
+   ]
+  ]
+ },
+ {
+  "service": "Zenodo",
+  "query": "Cas A supernova shock breakout infrared echo timing",
+  "utc": "2026-12-22T03:57:03.687508+00:00",
+  "count": 5460456,
+  "top": [
+   [
+    "2026-12-22",
+    "Exact reference values and truncated classical simulations of the 127-qubit kicked-Ising circuit: code and data",
+    "10.5281/zenodo.25512282"
+   ],
+   [
+    "2026-12-22",
+    "Replication package for: Combining KDM and Large Language Models to Generate Unit Tests That Detect Real Faults",
+    "10.5281/zenodo.25511903"
+   ],
+   [
+    "2026-12-22",
+    "Data and code for: Per-frame image editing or streaming video diffusion? Performance trade-offs and comparison biases in live virtual try-on",
+    "10.5281/zenodo.25511941"
+   ],
+   [
+    "2026-12-22",
+    "\u1ecc\u0300\u1e63\u1eb9\u0301 M\u00e9j\u00ec, the Fifteenth Od\u00f9 of If\u00e1: Overcoming, Purity, and Celebration with Humility",
+    "10.5281/zenodo.25512167"
+   ],
+   [
+    "2026-12-22",
+    "From Pairwise Decoding to Purification and Quantum Theory",
+    "10.5281/zenodo.25512213"
+   ],
+   [
+    "2026-12-22",
+    "From Chaotic Superefficiency to Unitary Grover Dynamics - Koopman spectra, primitive-root codes and optimal local clock removal",
+    "10.5281/zenodo.25512032"
+   ],
+   [
+    "2026-12-22",
+    "Tail entropy and periodic growth under finite continuum intersections",
+    "10.5281/zenodo.25512217"
+   ],
+   [
+    "2026-09-30",
+    "Digital Archives, Open Access and Innovations in Information Management: Evolving Role of Libraries in Implementing National Education Policy 2020",
+    "10.5281/zenodo.25512184"
+   ]
+  ],
+  "note": "unquoted full text query, count is all loosely matching records; top hits unrelated"
+ },
+ {
+  "service": "OpenAlex",
+  "query": "Peek light echoes Cas A milliparsec interstellar medium",
+  "utc": "2026-12-22T03:57:04.642552+00:00",
+  "count": 0,
+  "top": []
+ },
+ {
+  "service": "Zenodo",
+  "query": "Peek light echoes Cas A milliparsec interstellar medium",
+  "utc": "2026-12-22T03:57:06.601226+00:00",
+  "count": 5472240,
+  "top": [
+   [
+    "2026-12-22",
+    "Exact reference values and truncated classical simulations of the 127-qubit kicked-Ising circuit: code and data",
+    "10.5281/zenodo.25512282"
+   ],
+   [
+    "2026-12-22",
+    "Replication package for: Combining KDM and Large Language Models to Generate Unit Tests That Detect Real Faults",
+    "10.5281/zenodo.25511903"
+   ],
+   [
+    "2026-12-22",
+    "Data and code for: Per-frame image editing or streaming video diffusion? Performance trade-offs and comparison biases in live virtual try-on",
+    "10.5281/zenodo.25511941"
+   ],
+   [
+    "2026-12-22",
+    "\u1ecc\u0300\u1e63\u1eb9\u0301 M\u00e9j\u00ec, the Fifteenth Od\u00f9 of If\u00e1: Overcoming, Purity, and Celebration with Humility",
+    "10.5281/zenodo.25512167"
+   ],
+   [
+    "2026-12-22",
+    "From Pairwise Decoding to Purification and Quantum Theory",
+    "10.5281/zenodo.25512213"
+   ],
+   [
+    "2026-12-22",
+    "From Chaotic Superefficiency to Unitary Grover Dynamics - Koopman spectra, primitive-root codes and optimal local clock removal",
+    "10.5281/zenodo.25512032"
+   ],
+   [
+    "2026-12-22",
+    "Tail entropy and periodic growth under finite continuum intersections",
+    "10.5281/zenodo.25512217"
+   ],
+   [
+    "2026-09-30",
+    "Digital Archives, Open Access and Innovations in Information Management: Evolving Role of Libraries in Implementing National Education Policy 2020",
+    "10.5281/zenodo.25512184"
+   ]
+  ],
+  "note": "unquoted full text query, count is all loosely matching records; top hits unrelated"
+ },
+ {
+  "service": "SkyDex",
+  "query": "all open pull requests, title regex echo|Cas A|Cassiopeia A|8527|5451|supernova",
+  "utc": "2026-12-22T04:18:28.040227+00:00",
+  "count": 0,
+  "top": [],
+  "open_prs": 26
+ },
+ {
+  "service": "SkyDex",
+  "query": "code search main findings: \"light echo\"",
+  "utc": "2026-12-22T04:18:28.820480+00:00",
+  "count": 2,
+  "top": [
+   "findings/code/at2021abae/reproduce.py",
+   "findings/followups/roman-j100117p022656-double-transient/jwst-cosmosweb-rubin-audit.md"
+  ]
+ },
+ {
+  "service": "SkyDex",
+  "query": "code search main findings: \"Cassiopeia A\"",
+  "utc": "2026-12-22T04:18:35.491457+00:00",
+  "count": 0,
+  "top": []
+ },
+ {
+  "service": "SkyDex",
+  "query": "code search main findings: \"Cas A\"",
+  "utc": "2026-12-22T04:18:42.293625+00:00",
+  "count": 10,
+  "top": [
+   "findings/1h-1249-637-gaia-dr4-astrometric-orbit.md",
+   "findings/rx-j2030-5-4751-misassigned-46-day-orbit.md",
+   "findings/binary-evolution-pulsators-gaia-dr4.md",
+   "findings/code/euclid-dr1-j0351-6040-ring/stream_morph_selection.py",
+   "findings/tyche-2026-gaia-dr4-neowise-massive-star-ejections.md",
+   "findings/followups/binary-evolution-pulsators-gaia-dr4/code/combination-peaks-and-early-tess-delays/methods.md",
+   "findings/code/euclid-dr1-cosmic-noon-merger-physics/paper.tex",
+   "findings/followups/atlas-known-black-holes-neutron-stars-gaia-dr4/v6-recount-6954-entries-820-gaia-dr4-sources.md",
+   "findings/followups/binary-evolution-pulsators-gaia-dr4/combination-peaks-and-early-tess-delays.md",
+   "findings/code/roman-commissioning-deep-field-extragalactic-nulls/compendium_summary.json"
+  ]
+ },
+ {
+  "service": "SkyDex",
+  "query": "code search main findings: 8527 JWST",
+  "utc": "2026-12-22T04:18:49.150854+00:00",
+  "count": 21,
+  "top": [
+   "findings/orthogon-w10b-jwst-halo-ultracool-dwarfs-ext.md",
+   "findings/toi-6484-b.md",
+   "findings/desi-dr1-four-spectroscopic-strong-lenses.md",
+   "findings/code/jwst-hst-54-planet-bvoc-refutation/lane3_spectra_inventory.csv",
+   "findings/gaia-dr4-5952322268527918208-microlensing.md",
+   "findings/code/lp-890-9-c-jwst-prism/wave2_lp890_9c_bcontrol.json",
+   "findings/code/jwst-cosmos-web-75-moving-object/candidate-1742-known-object-exclusions.json",
+   "findings/_aliases.json",
+   "findings/code/lp-890-9-c-jwst-prism/wave2_lp890_9c.json",
+   "findings/code/orthogon-ch34-hst-jwst-wave4-halo-discoveries/summary_metrics.json",
+   "findings/code/orthogon-ch34-hst-jwst-wave4-halo-discoveries/protocol.json",
+   "findings/code/gaia-dr4-2025509879656895616/research/prior-check.json",
+   "findings/code/spherex-hephaistos/companion_bands.csv",
+   "findings/code/ngc300-c5-fading-source/jwst-native/headers/jw10046015006_02101_00002_nrca1_cal.json",
+   "findings/code/ngc300-c5-fading-source/jwst-native/calibration/encircled-energy.json",
+   "findings/code/neptune-decam-moon-recovery/tables_bundle.txt",
+   "findings/code/roman-wise-infrared-excess-dimming-null/A_minor_tables.txt",
+   "findings/code/euclid-dr1-j1142-7527-warped-disk/audit_5a_raw.json",
+   "findings/code/lhs-1140-b-miri-eclipse3/wave2_lhs1140b_eclipse3.json",
+   "findings/code/hz-hosts-300k-hephaistos-f/hephaistos_and_deblending_summary.json"
+  ]
+ },
+ {
+  "service": "SkyDex",
+  "query": "code search main findings: \"infrared echo\"",
+  "utc": "2026-12-22T04:18:55.950926+00:00",
+  "count": 4,
+  "top": [
+   "findings/vlass-nuclear-radio-variables.md",
+   "findings/three-extreme-mid-ir-optical-transients.md",
+   "findings/code/at2021abae/gate0.json",
+   "findings/code/gaia-dr4-2025509879656895616/research/prior-check.json"
+  ]
+ },
+ {
+  "service": "SkyDex",
+  "query": "code search main findings: \"dust echo\"",
+  "utc": "2026-12-22T04:19:02.765091+00:00",
+  "count": 9,
+  "top": [
+   "findings/code/macs0416-system6/run.py",
+   "findings/followups/ngc-3621-hsc-44261340-fade/herschel-pacs-2011.md",
+   "findings/vlass-j003135-2608-radio-brightening.md",
+   "findings/vlass-six-emerging-extragalactic-radio-transients.md",
+   "findings/followups/rsg-five-galaxy-episodic-dimmings/all-14-rsg-audit-and-flat-z-rate.md",
+   "findings/code/three-extreme-mid-ir-optical-transients/catalog.csv",
+   "findings/code/at2021abae/gate0.json",
+   "findings/multiepoch-xray-neowise-galaxy-coupling.md",
+   "findings/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity.md"
+  ]
+ },
+ {
+  "service": "Zenodo",
+  "query": "\"Cassiopeia A\" AND \"light echo\"",
+  "utc": "2026-12-22T04:19:09.764665+00:00",
+  "count": 1,
+  "top": [
+   [
+    "2026-12-15",
+    "A 22-year proper motion for J232101.52+581102.5 in the Cassiopeia A light-echo field"
+   ]
+  ]
+ },
+ {
+  "service": "Zenodo",
+  "query": "\"Cas A\" AND \"light echoes\"",
+  "utc": "2026-12-22T04:19:10.449877+00:00",
+  "count": 0,
+  "top": []
+ },
+ {
+  "service": "Zenodo",
+  "query": "\"JWST\" AND \"light echoes\"",
+  "utc": "2026-12-22T04:19:11.161760+00:00",
+  "count": 2,
+  "top": [
+   [
+    "2026-12-14",
+    "Mathematical Physics Model of Cymalogy"
+   ],
+   [
+    "2026-06-23",
+    "The Maternal Black Hole: A Left-Handed Chiral Holographic Fractal Mega-Cone with Coriolis Dynamics, Upon Whose Boundary Surfaces the Entire Universe Is Rendered. (19)."
+   ]
+  ]
+ }
+]

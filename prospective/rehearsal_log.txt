@@ -1,0 +1,32 @@
+ok   o044 complete, delayed part added | o044 PASS / PASS | 
+ok   o044 complete, no delayed part added | o044 FAIL / PASS | 
+ok   o044 at exactly the smallest allowed coverage | o044 PASS / PASS | 
+ok   o044 one pixel below the smallest allowed coverage | o044 NO VERDICT / NO VERDICT | pair with o042: joint coverage 80.000 percent is below 80; pair with o043: joint coverage 80.000 percent is below 80; pair with o041: joint coverage 80.000 percent is below 80
+ok   o044 with no usable pixel | o044 NO VERDICT / NO VERDICT | pair with o042: joint coverage 0.000 percent is below 80; pair with o043: joint coverage 0.000 percent is below 80; pair with o041: joint coverage 0.000 percent is below 80
+ok   o044 with no usable frozen pixel, rest of the map present | o044 NO VERDICT / NO VERDICT | pair with o042: joint coverage 0.000 percent is below 80; pair with o043: joint coverage 0.000 percent is below 80; pair with o041: joint coverage 0.000 percent is below 80
+ok   o044 with F444W identical to o043 | o044 NO VERDICT / NO VERDICT | pair with o043: denominator is not finite and positive
+ok   o045 without o044 | o045 NO VERDICT / NO VERDICT | required partner o044 not available at 3 to 35 d; required partner o044 not available at 3 to 20 d; no partner epoch at 3 to 20 d
+ok   both complete | o044 PASS / PASS, o045 PASS / PASS | 
+ok   o044 at 44.6 percent, o045 complete | o044 NO VERDICT / NO VERDICT, o045 NO VERDICT / NO VERDICT | pair with o044: joint coverage 44.620 percent is below 80
+ok   30,000 different pixels missing in each | o044 PASS / PASS, o045 NO VERDICT / NO VERDICT | pair with o044: joint coverage 70.254 percent is below 80
+ok   o044 time stamps +1 d in both filters | o044 NO VERDICT / NO VERDICT | f444w: time stamp 61038.82101 is not the frozen observation time 61037.82101; f070w: time stamp 61038.82101 is not the frozen observation time 61037.82101
+ok   o044 time stamps -8 d in both filters | o044 NO VERDICT / NO VERDICT | f444w: time stamp 61029.82101 is not the frozen observation time 61037.82101; f070w: time stamp 61029.82101 is not the frozen observation time 61037.82101
+ok   o044 F444W time stamp alone +1 d | o044 NO VERDICT / NO VERDICT | f444w: time stamp 61038.82101 is not the frozen observation time 61037.82101; the two filters do not share one observation time
+ok   o044 F070W time stamp alone +1 d | o044 NO VERDICT / NO VERDICT | f070w: time stamp 61038.82101 is not the frozen observation time 61037.82101; the two filters do not share one observation time
+ok   o044 with a wrong time, o045 good | o044 NO VERDICT / NO VERDICT, o045 NO VERDICT / NO VERDICT | required partner o044 not available at 3 to 35 d; required partner o044 not available at 3 to 20 d; no partner epoch at 3 to 20 d
+ok   o044 given twice | o044 NO VERDICT / NO VERDICT | epoch identifier given more than once
+ok   July epoch o027 offered as new | o027 NO VERDICT / NO VERDICT | epoch is not in the frozen list
+ok   grid centre rounded to 350.863 | o044 NO VERDICT / NO VERDICT | grid differs from the frozen grid
+ok   unit Jy/pixel in one filter | o044 NO VERDICT / NO VERDICT | f070w: unit is not MJy/sr
+ok   file built with another spec | o044 NO VERDICT / NO VERDICT | epoch file was built with another spec.json
+ok   filters exchanged | o044 NO VERDICT / NO VERDICT | f444w: product key or digest; f070w: product key or digest
+ok   map changed after it was built | o044 NO VERDICT / NO VERDICT | f070w: map does not match its recorded digest
+ok   second time stamp absent | o044 NO VERDICT / NO VERDICT | epoch file lacks mjd_f070w
+ok   adjacent outliers in different filters |  | 
+ok   test 1 interval includes its ends and nothing more |  | 
+ok   test 2 needs strictly less |  | 
+ok   a different partner cannot stand in for the frozen one |  | 
+ok   zero, negative or non finite denominator |  | 
+ok   program, complete |  | 
+ok   program, no usable pixel |  | 
+31/31 cases behave as written
